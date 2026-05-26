@@ -1,0 +1,1061 @@
+Wed Apr 15 06:58:58 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 06:58:58 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 06:58:58 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 06:58:59 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 06:58:59 UTC 2026 - Checking Memory...
+Wed Apr 15 06:59:40 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 06:59:40 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 06:59:40 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 06:59:40 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 06:59:40 UTC 2026 - Checking Memory...
+Wed Apr 15 07:02:10 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:02:10 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:02:10 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:02:11 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:02:11 UTC 2026 - Checking Memory...
+Wed Apr 15 07:02:11 UTC 2026 - Memory Usage: 38%
+Wed Apr 15 07:02:11 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:02:11 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:02:11 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:02:11 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:02:11 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:02:11 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:02:11 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:06:08 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:06:08 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:06:08 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:06:09 UTC 2026 - CPU Usage: 4.5%
+Wed Apr 15 07:06:09 UTC 2026 - Checking Memory...
+Wed Apr 15 07:06:09 UTC 2026 - Memory Usage: 39%
+Wed Apr 15 07:06:09 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:06:09 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:06:09 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:06:09 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:06:09 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:06:09 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:06:09 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:07:46 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:07:46 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:07:46 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:07:47 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:07:47 UTC 2026 - Checking Memory...
+Wed Apr 15 07:07:47 UTC 2026 - Memory Usage: 39%
+Wed Apr 15 07:07:47 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:07:47 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:07:47 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:07:47 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:07:47 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:07:47 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:07:47 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:09:01 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:09:01 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:09:01 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:09:01 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:09:01 UTC 2026 - Checking Memory...
+Wed Apr 15 07:09:01 UTC 2026 - Memory Usage: 39%
+Wed Apr 15 07:09:01 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:09:02 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:09:02 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:09:02 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:09:02 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:09:02 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:09:02 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:12:12 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:12:12 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:12:12 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:12:12 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:12:12 UTC 2026 - Checking Memory...
+Wed Apr 15 07:12:12 UTC 2026 - Memory Usage: 39%
+Wed Apr 15 07:12:12 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:12:13 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:12:13 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:12:13 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:12:13 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:12:13 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:12:13 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:14:10 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:14:10 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:14:10 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:14:10 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:14:10 UTC 2026 - Checking Memory...
+Wed Apr 15 07:14:10 UTC 2026 - Memory Usage: 39%
+Wed Apr 15 07:14:10 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:14:10 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:14:10 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:14:10 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:14:10 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:14:10 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:14:10 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:16:22 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:16:22 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:16:22 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:16:22 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:16:22 UTC 2026 - Checking Memory...
+Wed Apr 15 07:16:22 UTC 2026 - Memory Usage: 39%
+Wed Apr 15 07:16:22 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:16:23 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:16:23 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:16:23 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:16:23 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:16:23 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:16:23 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:17:09 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:17:09 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:17:09 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:17:09 UTC 2026 - CPU Usage: 4.5%
+Wed Apr 15 07:17:09 UTC 2026 - Checking Memory...
+Wed Apr 15 07:17:09 UTC 2026 - Memory Usage: 39%
+Wed Apr 15 07:17:09 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:17:10 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:17:10 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:17:10 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:17:10 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:17:10 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:17:10 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:17:52 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:17:52 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:17:52 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:17:52 UTC 2026 - CPU Usage: 4.8%
+Wed Apr 15 07:17:52 UTC 2026 - Checking Memory...
+Wed Apr 15 07:17:52 UTC 2026 - Memory Usage: 39%
+Wed Apr 15 07:17:52 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:17:53 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:17:53 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:17:53 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:17:53 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:17:53 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:17:53 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:19:56 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:19:56 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:19:56 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:19:56 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:19:56 UTC 2026 - Checking Memory...
+Wed Apr 15 07:19:56 UTC 2026 - Memory Usage: 39%
+Wed Apr 15 07:19:56 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:19:57 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:19:57 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:19:57 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:19:57 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:19:57 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:19:57 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:29:34 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:29:34 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:29:34 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:29:34 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:29:34 UTC 2026 - Checking Memory...
+Wed Apr 15 07:29:34 UTC 2026 - Memory Usage: 40%
+Wed Apr 15 07:29:34 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:29:35 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:29:35 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:29:35 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:29:35 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:29:35 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:29:35 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:33:49 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:33:49 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:33:49 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:33:50 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:33:50 UTC 2026 - Checking Memory...
+Wed Apr 15 07:33:50 UTC 2026 - Memory Usage: 39%
+Wed Apr 15 07:33:50 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:33:50 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:33:50 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:33:50 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:33:50 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:33:50 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:33:50 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:35:40 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:35:40 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:35:40 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:35:40 UTC 2026 - CPU Usage: 4.5%
+Wed Apr 15 07:35:40 UTC 2026 - Checking Memory...
+Wed Apr 15 07:35:40 UTC 2026 - Memory Usage: 39%
+Wed Apr 15 07:35:40 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:35:41 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:35:41 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:35:41 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:35:41 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:35:41 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:35:41 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:38:18 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:38:18 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:38:18 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:38:18 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:38:18 UTC 2026 - Checking Memory...
+Wed Apr 15 07:38:18 UTC 2026 - Memory Usage: 46%
+Wed Apr 15 07:38:18 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:38:19 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:38:19 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:38:19 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:38:19 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:38:19 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:38:19 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:38:44 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:38:44 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:38:44 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:38:44 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:38:44 UTC 2026 - Checking Memory...
+Wed Apr 15 07:38:44 UTC 2026 - Memory Usage: 41%
+Wed Apr 15 07:38:44 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:38:45 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:38:45 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:38:45 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:38:45 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:38:45 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:38:45 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:38:59 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:38:59 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:38:59 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:38:59 UTC 2026 - CPU Usage: 4.8%
+Wed Apr 15 07:38:59 UTC 2026 - Checking Memory...
+Wed Apr 15 07:38:59 UTC 2026 - Memory Usage: 40%
+Wed Apr 15 07:38:59 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:39:00 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:39:00 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:39:00 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:39:00 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:39:00 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:39:00 UTC 2026 - Script Completed Successfully
+Wed Apr 15 07:48:37 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:48:37 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:48:37 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:48:37 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:48:37 UTC 2026 - Checking Memory...
+Wed Apr 15 07:48:37 UTC 2026 - Memory Usage: 40%
+Wed Apr 15 07:48:37 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:48:37 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:48:37 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:48:37 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:48:37 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:48:37 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:48:37 UTC 2026 - Script Completed Successfully
+Total Errors: 4
+Wed Apr 15 07:48:37 UTC 2026 - ====== Script Ended ======
+Wed Apr 15 07:50:02 UTC 2026 - [Monitoring-Automation_Script.sh] ===== Script Started =====
+Wed Apr 15 07:50:02 UTC 2026 - Checking System Info...
+Linux ip-172-31-4-238.ec2.internal 6.12.0-124.47.1.el10_1.x86_64 #1 SMP PREEMPT_DYNAMIC Sat Mar 21 20:20:55 EDT 2026 x86_64 GNU/Linux
+Wed Apr 15 07:50:02 UTC 2026 - Checking CPU & Memory...
+Wed Apr 15 07:50:02 UTC 2026 - CPU Usage: 0.0%
+Wed Apr 15 07:50:02 UTC 2026 - Checking Memory...
+Wed Apr 15 07:50:02 UTC 2026 - Memory Usage: 40%
+Wed Apr 15 07:50:02 UTC 2026 - Checking disk usage....
+Wed Apr 15 07:50:03 UTC 2026 - INFO: crond[@]} not Installed, skipping
+Wed Apr 15 07:50:03 UTC 2026 - Checking logs for ERROR/FAIL...
+Apr 14 07:18:11 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:15 ip-172-31-4-238 augenrules[714]: failure 1
+Apr 14 07:18:16 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 07:18:16 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 07:18:18 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 07:18:19 ip-172-31-4-238 kdumpctl[1213]: kdump: Starting kdump: [FAILED]
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 07:18:19 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 12:41:06 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:10 ip-172-31-4-238 augenrules[712]: failure 1
+Apr 14 12:41:11 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 12:41:11 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 12:41:14 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 12:41:15 ip-172-31-4-238 kdumpctl[1209]: kdump: Starting kdump: [FAILED]
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 12:41:15 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 14 15:22:31 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:35 ip-172-31-4-238 augenrules[709]: failure 1
+Apr 14 15:22:36 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 14 15:22:36 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 14 15:22:37 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 14 15:22:39 ip-172-31-4-238 kdumpctl[1207]: kdump: Starting kdump: [FAILED]
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 14 15:22:39 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Apr 15 06:46:02 ip-172-31-4-238 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:06 ip-172-31-4-238 augenrules[711]: failure 1
+Apr 15 06:46:07 ip-172-31-4-238 kernel: platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+Apr 15 06:46:07 ip-172-31-4-238 kernel: cfg80211: failed to load regulatory.db
+Apr 15 06:46:08 ip-172-31-4-238 systemd[1]: nm-cloud-setup.service: Failed with result 'signal'.
+Apr 15 06:46:10 ip-172-31-4-238 kdumpctl[1208]: kdump: Starting kdump: [FAILED]
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Main process exited, code=exited, status=1/FAILURE
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: kdump.service: Failed with result 'exit-code'.
+Apr 15 06:46:10 ip-172-31-4-238 systemd[1]: Failed to start kdump.service - Crash recovery kernel arming.
+Wed Apr 15 07:50:03 UTC 2026 - Cleaning old log files...
+Wed Apr 15 07:50:03 UTC 2026 - Running Retry Logic...
+Wed Apr 15 07:50:03 UTC 2026 - Success on attempt 1
+Wed Apr 15 07:50:03 UTC 2026 - Script Completed Successfully
+======= SUMMARY =======
+Total Errors: 4
+Wed Apr 15 07:50:03 UTC 2026 - ====== Script Ended ======

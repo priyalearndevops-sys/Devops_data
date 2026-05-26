@@ -1,0 +1,4 @@
+Wed Apr 15 06:49:17 UTC 2026 - ERROR: File '/var/log/syslog' missing or not readable!
+Wed Apr 15 06:52:07 UTC 2026 - ERROR: File '/var/log/messages' missing or not readable!
+Wed Apr 15 06:55:12 UTC 2026 - ERROR: File '/var/log/cron' missing or not readable!
+Wed Apr 15 06:57:22 UTC 2026 - ERROR: File '/var/log/messages' missing or not readable!

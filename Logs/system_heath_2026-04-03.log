@@ -1,0 +1,7 @@
+========= DISK USAGE ==========
+DEBUG: CHECKING /dev/nvme0n1p3 USAGE=24
+WARNING: /dev/nvme0n1p3 usage is 24%
+DEBUG: CHECKING efivarfs USAGE=4
+efivarfs usage is 4%
+DEBUG: CHECKING /dev/nvme0n1p2 USAGE=5
+/dev/nvme0n1p2 usage is 5%
